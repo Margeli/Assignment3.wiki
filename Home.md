@@ -1,7 +1,7 @@
 
 ## Index:
 
-[General Analisis](https://github.com/polferrando98/Commando-by-Aperture-Wolves/wiki/1.-General-Analysis)
+[General Analisis]()
 
 [Controlls](https://github.com/Margeli/Assignment2/wiki/2.-Controlls)
 
