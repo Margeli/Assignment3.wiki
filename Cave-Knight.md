@@ -10,4 +10,4 @@
 
 [4. Audio](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/wiki/4.-Audio)
 
-[5. Art](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/wiki/5.-Art)
+[5. Art](https://github.com/Margeli/Assignment2/wiki/Art)
