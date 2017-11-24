@@ -1,0 +1,14 @@
+- "RETURN" to attack.
+- "ASWD" or "LEFT,DOWN,UP,RIGHT" arrows to move the character.
+- "SPACE" bar to jump. Press it twice and you'll get a double jump.
+- "LEFT SHIFT" key to sprint.
+- "F1" to start from the very first level.
+- "F2" to start from the beginning of the current level.
+- "F5" to save the current state.
+- "F6" to load the previous state.
+- "F7" to see FPS and other info (hold key).
+- "F8" to show colliders and enemie's path to the player.
+- "F9" to activate god mode.
+- "F10" to desactivate god mode.
+- "F11" to cap FPS to 30.
+
