@@ -1,0 +1,18 @@
+- Two levels (improved).
+- Save and load.
+- Moving character with jump and run habilities.
+- Parallax effect.
+- Music.
+- Additional feature is double jump.
+- Animations loaded from XML as innovation.
+- Full live-die cicle.
+- Points and maximum points.
+- Walking enemies (Trolls).
+- Flying enemies (Flyes).
+- Pathfinding (A*) for enemies AI.
+- Sound effects.
+- FPS handler.
+- UML of the Entities system.
+- Pick-ups.
+- Despawn of the enemies.
+- Enemies can be killed by jumping above them.
