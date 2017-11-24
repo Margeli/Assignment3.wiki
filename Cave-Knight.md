@@ -10,7 +10,7 @@ The goal of the game is to get to the end of the levels and get as many points a
 
 [1. General Analisis](https://github.com/polferrando98/Commando-by-Aperture-Wolves/wiki/1.-General-Analysis)
 
-[2. Design](https://github.com/polferrando98/Commando-by-Aperture-Wolves/wiki/2.--Design)
+[2. Controlls](https://github.com/Margeli/Assignment2/wiki/Controlls)
 
 [3. User Interface ](https://github.com/polferrando98/Commandos-by-Aperture-Wolves/wiki/3.-UI)
 
