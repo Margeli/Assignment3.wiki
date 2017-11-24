@@ -1,12 +1,10 @@
 # Game Development Assignment 2
 
-**[GitHub](https://github.com/Margeli/Assignment1)**
-
 **[@Margeli](https://github.com/Margeli) & [@RogerJimbo](https://github.com/RogerJimbo)**
 
 <p align="center">
   <img />
-[[https://github.com/polferrando98/Commando-by-Aperture-Wolves/blob/master/assets%20wiki/Fotos%20Wiki/Profile%20photos%20and%20cover/CommandoLogo.png]]
+[[https://github.com/Margeli/Assignment2/blob/master/Game/textures/menu_back.png]]
 </p>
 
 Cave Knight is a game developed by Carles Margelí and Roger Sanchez. It has been created for Game Developement subject in the UPC grade Videogame design and developement.  
